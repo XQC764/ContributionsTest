@@ -1,2 +1,12 @@
 
-print("hiprint("hi")
+p
+ri
+
+n
+t
+(
+  "
+  h
+i"
+
+)
